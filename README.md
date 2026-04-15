@@ -1,12 +1,17 @@
-# CPE009A - CPE12S1
-# 💫 Hello! I'm Loreen Pilapil,
-# About Me:
-🌱 I’m currently learning Phyton #newbie <br> 
-Some of my projects are available at [https://github.com/Pilapilcpe/CPE201A_FP_PILAPIL.git](https://github.com/Pilapilcpe/CPE201A_FP_PILAPIL.git)
+<h1>💫 Hello! I'm Loreen Pilapil</h1>
+
+<h2>About Me:</h2>
+
+<p>
+🌱 I’m currently learning Python #newbie<br>
+🔭 I’m currently working on MacroTracker using Python
+</p> <br>
+
+📂 Some of my projects are available at <br> 👉[https://github.com/Pilapilcpe/CPE201A_FP_PILAPIL.git](https://github.com/Pilapilcpe/CPE201A_FP_PILAPIL.git)
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=pilapilcpe&label=Profile%20views&color=0e75b6&style=flat" alt="pilapilcpe" /> </p>
 
-# 🌐 Socials:
+# 📫 How to reach me 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:qljpilapil@tip.edu.ph) 
 
 # 💻 Tech Stack:
@@ -15,9 +20,6 @@ Some of my projects are available at [https://github.com/Pilapilcpe/CPE201A_FP_P
 ![](https://github-readme-stats.vercel.app/api?username=Pilapilcpe&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=Pilapilcpe&theme=shadow_red&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pilapilcpe&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Pilapilcpe&theme=shadow_red&no-frame=false&no-bg=true&margin-w=4)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Pilapilcpe&icon=6&color=4)](https://visitcount.itsvg.in)
