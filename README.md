@@ -1,27 +1,68 @@
-<h1>💫 Hello! I'm Loreen Pilapil</h1>
+## Learning log
 
-<h2>About Me:</h2>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=Pilapilcpe&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244888649%3Fu%3D197708b9f5b40a57c0258bb71721ec6e3c2e935a%26v%3D4" alt="Pilapilcpe hero visual" />
+</p>
 
-<p>
-🌱 I’m currently learning Python #newbie<br>
-🔭 I’m currently working on MacroTracker using Python
-</p> <br>
+**Pilapilcpe**
 
-📂 Some of my projects are available at <br> 👉[https://github.com/Pilapilcpe/CPE201A_FP_PILAPIL.git](https://github.com/Pilapilcpe/CPE201A_FP_PILAPIL.git)
+## Currently learning
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pilapilcpe&label=Profile%20views&color=0e75b6&style=flat" alt="pilapilcpe" /> </p>
+> Building useful things and learning in public.
 
-# 📫 How to reach me 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:qljpilapil@tip.edu.ph) 
+**Learning**
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Pilapilcpe&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Pilapilcpe&theme=shadow_red&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pilapilcpe&theme=shadow_red&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+- C++
+- Python
+- Jupyter Notebook
 
----
-[![](https://visitcount.itsvg.in/api?id=Pilapilcpe&icon=6&color=4)](https://visitcount.itsvg.in)
+## Projects 
 
-![009a gif](https://github.com/user-attachments/assets/c8af4587-0d27-430c-b192-287d869578d7)
+[View repository](https://github.com/NatMendoza/CPE009A-FINAL-PROJECT-OOP1.git)
+</details>
+
+<details>
+<summary><b>CPE009A-FINAL-PROJECT</b> · python</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/Campocpe/CPE009B-final-project---pay-slip-generator.git)
+</details>
+
+<details>
+<summary><b>CPE009B-FINAL-PROJECT</b> · python</summary>
+
+A selected project from this GitHub profile.<br/>
+⭐ 0 · 🍴 0
+
+[View repository](https://github.com/Guilliancpe/DSA_FINAL_PROJECT.git)
+</details>
+
+<details>
+<summary><b>CPE010-FINAL-PROJECT</b> · C++</summary>
+
+contains hoa4 codes<br/>
+⭐ 0 · 🍴 0
+
+
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=pilapilcpe&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244888649%3Fu%3D197708b9f5b40a57c0258bb71721ec6e3c2e935a%26v%3D4" alt="pilapilcpe stats visual" />
+</p>
+
+## Learning streak
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=pilapilcpe&theme=neon" alt="pilapilcpe contribution activity" />
+</p>
+
+## Say hello
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=pilapilcpe&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244888649%3Fu%3D197708b9f5b40a57c0258bb71721ec6e3c2e935a%26v%3D4" alt="pilapilcpe social visual" />
+</p>
+
+<a href="https://github.com/pilapilcpe">GitHub</a>
+
+<p align="center"><sub>pilapilcpe · Learning profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
