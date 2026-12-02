@@ -8,9 +8,6 @@
 
 ## Currently learning
 
-> Building useful things and learning in public.
-
-**Learning**
 
 - C++
 - Python
