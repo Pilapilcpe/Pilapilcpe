@@ -18,16 +18,13 @@
 
 ## Projects 
 
-[View repository](https://github.com/NatMendoza/CPE009A-FINAL-PROJECT-OOP1.git)
-</details>
-
 <details>
 <summary><b>CPE009A-FINAL-PROJECT</b> · python</summary>
 
 A selected project from this GitHub profile.<br/>
 ⭐ 0 · 🍴 0
 
-[View repository](https://github.com/Campocpe/CPE009B-final-project---pay-slip-generator.git)
+<a href="https://github.com/NatMendoza/CPE009A-FINAL-PROJECT-OOP1.git">View repository</a>
 </details>
 
 <details>
@@ -36,14 +33,17 @@ A selected project from this GitHub profile.<br/>
 A selected project from this GitHub profile.<br/>
 ⭐ 0 · 🍴 0
 
-[View repository](https://github.com/Guilliancpe/DSA_FINAL_PROJECT.git)
+<a href="https://github.com/Campocpe/CPE009B-final-project---pay-slip-generator.git">View repository</a>
 </details>
 
 <details>
 <summary><b>CPE010-FINAL-PROJECT</b> · C++</summary>
 
-contains hoa4 codes<br/>
+Contains HOA4 codes.<br/>
 ⭐ 0 · 🍴 0
+
+<a href="https://github.com/Guilliancpe/DSA_FINAL_PROJECT.git">View repository</a>
+</details>
 
 
 
