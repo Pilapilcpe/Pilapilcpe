@@ -1,4 +1,4 @@
-## Learning log
+
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/hero?username=Pilapilcpe&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F244888649%3Fu%3D197708b9f5b40a57c0258bb71721ec6e3c2e935a%26v%3D4" alt="Pilapilcpe hero visual" />
